@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>情報Ⅰ デジタル表現 教材アプリ集</title>
+    <style>
+        /* 全体の基本設定 */
+        body {
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        /* ヘッダー */
+        header {
+            background-color: #0056b3;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+        }
+
+        header p {
+            margin: 0.5rem 0 0;
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* メインコンテナ */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem 3rem;
+        }
+
+        /* * グリッドレイアウトの設定 (ここがレスポンシブの要です)
+         * 画面幅に合わせて、最小300pxのカードを配置できるだけ並べます
+         */
+        .app-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        /* 各アプリのカード */
+        .app-card {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-decoration: none;
+            color: inherit;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            border-top: 4px solid #0056b3;
+        }
+
+        /* ホバー時のアクション */
+        .app-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+
+        .app-card h2 {
+            margin: 0 0 0.5rem;
+            font-size: 1.2rem;
+            color: #0056b3;
+        }
+
+        .app-card p {
+            margin: 0;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            color: #555;
+            flex-grow: 1; /* テキストが短い場合もボタンを下に押し下げる */
+        }
+
+        .app-card .tag {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-size: 0.8rem;
+            padding: 0.2rem 0.6rem;
+            border-radius: 999px;
+            margin-top: 1rem;
+            align-self: flex-start;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>情報Ⅰ デジタル表現 教材ポータル</h1>
+        <p>授業で使うWebアプリケーションの一覧です</p>
+    </header>
+
+    <div class="container">
+        <div class="app-grid">
+            <a href="https://nyaz-tig-cross.github.io/digital-audio/" class="app-card" target="_blank" rel="noopener noreferrer">
+                <h2>1. 音声デジタル化シミュレータ</h2>
+                <p>音声をデジタル化するpcm方式の３つ工程を可視化して表示します。スライダーを操作することでデジタル化の数値が変化していく様子を体感できます。</p>
+                <span class="tag">音のデジタル表現</span>
+            </a>
+
+            <a href="https://nyaz-tig-cross.github.io/sound-sampling-demo/" class="app-card" target="_blank" rel="noopener noreferrer">
+                <h2>2. 音声のデジタル化体験アプリ（加工版）</h2>
+                <p>実際の音声データをサンプリング周波数と量子化ビット数を変化させることで、聴こえ方の違いを体験することができます。</p>
+                <span class="tag">音のデジタル表現</span>
+            </a>
+
+            <a href="https://nyaz-tig-cross.github.io/RGB_CMY-demo-app/" class="app-card" target="_blank" rel="noopener noreferrer">
+                <h2>3. 光と色の三原色シミュレータ</h2>
+                <p>RGB/CMYをそれぞれ重ね合わせることで、どのように色が変化していくかを体験的に理解できます。</p>
+                <span class="tag">画像のデジタル表現</span>
+            </a>
+
+            <a href="https://nyaz-tig-cross.github.io/bgcolor-app/" class="app-card" target="_blank" rel="noopener noreferrer">
+                <h2>4. 背景色変更アプリケーション</h2>
+                <p>Webセーフカラーを直接入力することで、背景色を変更することができるアプリケーションです。シンプルな作りで、RGBの理解に役立ちます。</p>
+                <span class="tag">画像のデジタル表現</span>
+            </a>
+
+            <a href="https://nyaz-tig-cross.github.io/mosaic-app/" class="app-card" target="_blank" rel="noopener noreferrer">
+                <h2>5. 画像デジタル化チェンジャーアプリ</h2>
+                <p>実際の画像データをダウンロードして、標本化と量子化の数値を変化させることで、デジタル化した画像の基本原理を理解することができます。</p>
+                <span class="tag">画像のデジタル表現</span>
+            </a>
+
+            <a href="https://nyaz-tig-cross.github.io/mojibake-demo/" class="app-card" target="_blank" rel="noopener noreferrer">
+                <h2>6. 文字化け体験アプリ</h2>
+                <p>文字化けを表示させることで、文字コードに対する理解を深めるアプリケーションです。</p>
+                <span class="tag">文字のデジタル化</span>
+            </a>
+
+            <a href="https://nyaz-tig-cross.github.io/outline-vs-bitmap-font/" class="app-card" target="_blank" rel="noopener noreferrer">
+                <h2>7. ビットマップフォント VS アウトラインフォント</h2>
+                <p>ビットマップフォントとアウトラインフォントをそれぞれ表示し、拡大や操作をすることで違いを体感的に理解するアプリケーションです。</p>
+                <span class="tag">文字のデジタル化</span>
+            </a>
+
+            <a href="https://nyaz-tig-cross.github.io/logic-circuit-learner/" class="app-card" target="_blank" rel="noopener noreferrer">
+                <h2>8. 基本論理回路学習シミュレータ</h2>
+                <p>論理回路の学習に特化した対話型Webシミュレーターです。</p>
+                <span class="tag">コンピュータの仕組み　論理回路</span>
+            </a>
+
+            <a href="https://nyaz-tig-cross.github.io/Angou-Visualizer/" class="app-card" target="_blank" rel="noopener noreferrer">
+                <h2>9. 暗号方式別シミュレータ</h2>
+                <p>暗号化の基本である「共通鍵暗号方式」「公開鍵暗号方式」「デジタル署名」の3つのフローを、アニメーションと実際の操作を通じて体験できるアプリです。</p>
+                <span class="tag">情報セキュリティ</span>
+            </a>            
+            </div>
+    </div>
+
+</body>
+</html>
